@@ -1,0 +1,33 @@
+/* minimal styles (kept from previous version) */
+:root{--bg:#0b1220;--card:#0e1730;--text:#eaf0ff;--muted:#b7c4e4;--accent:#3bd39c;--accent-2:#3ba7d3;--line:#1e2a4a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif}
+.container{width:min(1100px,92%);margin:auto}
+.site-header{position:sticky;top:0;background:rgba(11,18,32,.8);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{width:28px;height:28px}
+.nav ul{display:flex;gap:16px;list-style:none}
+.btn{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#000;padding:10px 14px;border-radius:10px;text-decoration:none}
+.section{padding:50px 0;border-bottom:1px solid var(--line)}
+.section.alt{background:rgba(255,255,255,.03)}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{background:var(--card);border:1px solid var(--line);padding:16px;border-radius:14px}
+.fine{color:var(--muted)}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form{background:var(--card);border:1px solid var(--line);padding:16px;border-radius:14px;display:grid;gap:12px}
+.site-footer{padding:24px 0}
+
+/* Gallery & welcome */
+.welcome-copy{margin-top:12px;color:var(--text)}
+.welcome-copy .ticks{color:var(--muted)}
+.gallery .card img{border-radius:10px}
+.gallery figure{margin:0}
+.gallery figcaption{margin-top:8px;color:var(--muted);font-size:14px}
+
+.devis-note{margin-top:12px;color:var(--muted);font-size:15px}
+.devis-note strong{color:var(--text)}
+
+/* CTA banner */
+.ctabanner{background:linear-gradient(90deg, rgba(59,211,156,0.18), rgba(59,167,211,0.18)); border-top:1px solid var(--line); border-bottom:1px solid var(--line)}
+.ctabox{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ctatext{margin:0;color:var(--text);font-weight:600}
+@media (max-width: 720px){.ctabox{flex-direction:column;align-items:flex-start}}
